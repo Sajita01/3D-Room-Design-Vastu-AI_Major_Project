@@ -119,14 +119,4 @@ python reconstruction_pipeline.py
 python vastu_pipeline.py --video your_room_video.mp4
 ```
 
----
-
-## Limitations & Future Work
-- MiDaS produces relative depth (not metric) — 
-  LiDAR integration planned for future
-- YOLOv8n trained on COCO — 
-  fine-tuning on Nepali furniture types is a future goal
-- Real-time AR overlay on mobile is a planned enhancement
-- Full Structured3D dataset training (196,000 images) 
-  would improve segmentation accuracy
 
